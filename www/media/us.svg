@@ -22,7 +22,8 @@
     #MA,
     #NH,
     #ME,
-    #MO
+    #MO,
+    #WI
     {
       fill: gold;
     }
