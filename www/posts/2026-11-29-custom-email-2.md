@@ -35,3 +35,15 @@ Another obvious solution would be to pay Google for a workspace. This does inclu
 ### ProtonMail
 
 Another option that boasts privacy and security is ProtonMail. This one charges **$5/mo** for a single custom domain or **$13/mo** for 3 custom domains. If I were to pay for this expensive service, I would probably just switch over all my online-office needs (e.g. docs, sheets, etc.) over there since that would come with a whopping 500GB storage. I'm not sure how compatible it is with Google Drive, though, so the initial switchover would be massively painful.
+
+## Raspberry Pi
+
+I also looked into setting up an SMTP server on my Raspberry Pi. Unfortunately, from a bit of research, I learned that major email providers reject mail sent from residential IP ranges, and some internet service providers block outbound port 25, where mail is typically sent. Even if I could get around all this (e.g. with a VPN, probably paid...) I would also be on the hook for TLS, SPF, DKIM, and DMARC updates. It would definitely expose more weaknesses to my home network, and I don't want to invite a hacker in.
+
+## Lazy Option
+
+Another option is... nothing. As in, just *do nothing*. It will suck to not be able to send email as my custom email (as easily) anymore, but I wasn't depending on it for anything. I'll be able to access all of my online accounts without this feature. But, I won't be able to "hide" my Gmail address anymore.
+
+For example, I created the <npm@nicfv.com> alias to reply to support tickets I created on [NPM](https://www.npmjs.com/). Now, I will need to reply with my actual Gmail account. I also had created different aliases for other purposes, such as contacting job recruiters. I didn't want them to have knowledge of my personal Gmail account, but I loved the convenience of using the same inbox for everything.
+
+For those rare, one-off cases where I do absolutely need to send mail as one of my custom domains, I can follow the steps for using SMTP2Go with a desktop email client. It will be very inconvenient, but luckily I will have no email forwarding downtime, since I don't touch those records.
