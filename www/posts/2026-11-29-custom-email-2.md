@@ -27,3 +27,11 @@ As with most problems, this one can be solved with money. What a disgusting soci
 ### NameCheap
 
 The most obvious solution would just be to pay NameCheap to host my inboxes directly there. This would make the most sense since this is also where I park and renew my domains. Annoyingly, though, a single mailbox is currently about **$15/yr** and 3 mailboxes (what I would need) is at **$42/yr** ($3.50/mo.)
+
+### Google Workspace
+
+Another obvious solution would be to pay Google for a workspace. This does include custom emails although I'm not sure if I can "bring one over" that I already own, or if I will need to register a new domain with Google Domains. The price is **$7/mo**. Either way, am I seriously considering giving Google money after they rug-pulled a really nice and useful feature away from me?
+
+### ProtonMail
+
+Another option that boasts privacy and security is ProtonMail. This one charges **$5/mo** for a single custom domain or **$13/mo** for 3 custom domains. If I were to pay for this expensive service, I would probably just switch over all my online-office needs (e.g. docs, sheets, etc.) over there since that would come with a whopping 500GB storage. I'm not sure how compatible it is with Google Drive, though, so the initial switchover would be massively painful.
