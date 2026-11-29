@@ -4,19 +4,19 @@ I used to be able to send emails from my custom domains directly within Gmail as
 
 ## Zoho Mail
 
-One of my old ideas was using [Zoho Mail](./2024-12-23-custom-email.md#zoho-mail). I created a feww account and it was relatively easy to connect a domain and set up a mailbox for it. From what I found, this is an all-in-one mailbox, which includes email sending and receiving. This is nice, but that cuts off my email forwarding service (which Gmail still allows...for now) to my personal Gmail inbox.
+One of my old ideas was using [Zoho Mail](./2024-12-23-custom-email.md#zoho-mail). I created a free account and it was relatively easy to connect a domain and set up a mailbox for it. From what I found, this is an all-in-one mailbox, which includes email sending and receiving. This is nice, but that cuts off my email forwarding service (which Gmail still allows...for now) to my personal Gmail inbox.
 
-However, the real drawback to Zoho Mail is that their free tier allows up to 5 distinct emails but only under one domain. Meaning that I can create <me@nicfv.com> and <other@nicfv.com> but not <me@other.com>. Because I currently pay for 3 domains, I would only be able to choose one of them to be able to send mail from. The other two, I would leave set up with their email forwarding service.
+However, the real drawback to Zoho Mail is that their free tier allows up to 5 distinct emails but only under one domain. Meaning that I can create <me@nicfv.com> and <other@nicfv.com> but not <me@other.com>. Because I currently pay for 3 domains, I would only be able to choose one of them to send mail from. For the other two, I would leave them set up with email forwarding service.
 
 For Zoho Mail, I had to set up a `TXT` record to verify my domain with Zoho, an `SPF` record, a `DKIM` record, and three custom `MX` records (which is why I lost the email forwarding service.)
 
 ## SMTP2Go
 
-Another idea suggested by AI was to only set up the outbound SMTP requirement, by using a free service such as SMTP2Go, which allows up to 1,000 sent emails per month. I created a free account here too and set up one of my custom domains here. SMTP2Go's free tier allows unlimited email addresses from up to 5 custom domains, which is five times more than Zoho, and more than I need.
+Another idea was to only set up the outbound SMTP requirement, by using a free service such as SMTP2Go, which allows up to 1,000 sent emails per month. I created a free account here too and set up one of my custom domains. SMTP2Go's free tier allows unlimited email addresses from up to 5 custom domains, which is five times more than Zoho, and more than I need.
 
 This one only required three `CNAME` records (sender-policy framework, DKIM signing, and HTTPS link tracking) and did not require me to add custom `MX` records, so I was able to leave the email forwarding records on my domain.
 
-In order to actually start sending emails, I had to create an SMTP user account within SMTP2Go which includes a username and password. Then, I installed a desktop email client. Since I'm using Kubuntu, I installed the native Kmail email client. From there, I went into Settings > Configure > Accounts > Sending > Add. From there, it was pretty easy. I added SMTP2Go's mail server (`mail.smtp2go.com`) and my SMTP account username and password I just created. Then I selected port `2525` with TLS. Now, I was able to send emails from my custom domain.
+In order to actually start sending emails, I had to create an SMTP user account within SMTP2Go which includes a username and password. Then, I installed a desktop email client. Since I'm using Kubuntu, I installed the native Kmail email client. From there, I went into Settings > Configure > Accounts > Sending > Add. It was pretty easy to add SMTP2Go's mail server (`mail.smtp2go.com`) and my SMTP account username and password I just created. Then I selected port `2525` with TLS. Now, I was able to send emails from my custom domain.
 
 However, all emails are still received in my Gmail inbox, which could be a good or bad thing. For one, I don't receive any emails to Kmail client, so a conversation flow would be a little awkward. (Send from one inbox, receive in another.) But on the other hand, I don't like the feeling of being "watched", so at least SMTP2Go would only hear half the conversations that I have using my custom emails only.
 
@@ -47,3 +47,5 @@ Another option is... nothing. As in, just *do nothing*. It will suck to not be a
 For example, I created the <npm@nicfv.com> alias to reply to support tickets I created on [NPM](https://www.npmjs.com/). Now, I will need to reply with my actual Gmail account. I also had created different aliases for other purposes, such as contacting job recruiters. I didn't want them to have knowledge of my personal Gmail account, but I loved the convenience of using the same inbox for everything.
 
 For those rare, one-off cases where I do absolutely need to send mail as one of my custom domains, I can follow the steps for using SMTP2Go with a desktop email client. It will be very inconvenient, but luckily I will have no email forwarding downtime, since I don't touch those records.
+
+And, as a small silver lining, when I *do* send those emails from SMTP2Go, I don't have that `via gmail.com` banner for my emails anymore!
