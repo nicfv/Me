@@ -16,6 +16,12 @@ Another idea was to only set up the outbound SMTP requirement, by using a free s
 
 This one only required three `CNAME` records (sender-policy framework, DKIM signing, and HTTPS link tracking) and did not require me to add custom `MX` records, so I was able to leave the email forwarding records on my domain.
 
+| Type | Host | Value |
+| ---- | ---- | ----- |
+| `CNAME` | `from` | `return.smtp2go.net` |
+| `CNAME` | `s######._domainkey` | `dkim.smtp2go.net` |
+| `TXT` | `_dmarc` | `v=DMARC1; p=none;` |
+
 In order to actually start sending emails, I had to create an SMTP user account within SMTP2Go which includes a username and password. Then, I installed a desktop email client. Since I'm using Kubuntu, I installed the native Kmail email client. From there, I went into Settings > Configure > Accounts > Sending > Add. It was pretty easy to add SMTP2Go's mail server (`mail.smtp2go.com`) and my SMTP account username and password I just created. Then I selected port `2525` with TLS. Now, I was able to send emails from my custom domain.
 
 However, all emails are still received in my Gmail inbox, which could be a good or bad thing. For one, I don't receive any emails to Kmail client, so a conversation flow would be a little awkward. (Send from one inbox, receive in another.) But on the other hand, I don't like the feeling of being "watched", so at least SMTP2Go would only hear half the conversations that I have using my custom emails only.
