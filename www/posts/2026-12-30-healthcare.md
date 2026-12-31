@@ -49,6 +49,6 @@ Hospitals should also publish rates for each medical coding for people *without*
 
 ### Health Incentives
 
-Another way to limit medical spending is to simply be healthier, and needing less visits to a medical office. One way to achieve this is with "health-focused" design. My town is very pedestrian friendly, but I've been in places where the pedestrian infrastructure is awful. Have you ever noticed how those places tend to be the most obese? Pedestrian infrastructure is a good start, but we also need more outdoor "third" spaces for people to excersise, hike, and recreate.
+Another way to limit medical spending is to simply be healthier, thus needing less frequent visits to a medical office. One way to achieve this is with "health-focused" design. My town is very pedestrian friendly, but I've been in places where the pedestrian infrastructure is awful. Have you ever noticed how those places tend to be the most obese? Pedestrian infrastructure is a good start, but we also need more outdoor "third" spaces for people to excersise, hike, and recreate.
 
 Lastly, as a society we *absolutely need* to stop rejecting science and scientific research. During the COVID-19 pandemic, wearing a mask stopped being a health-responsible decision and started becoming a political statement. Get over yourself; listen to science, wear the mask, and get the shot. It really doesn't hurt that bad.
