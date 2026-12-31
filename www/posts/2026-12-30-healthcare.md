@@ -34,3 +34,21 @@ The fact that hospitals can legally charge tens of thousands of dollars for a fe
 > Imagine going to a restaurant and ordering a new dish you've never tried. The menu doesn't show prices, but you've been to restaurants like this before. You might be expecting to pay around \\$80 after drinks and tip, but then the waiter hands you a check for \\$2,000. I suppose this is technically *legal*, but is it ethical for the restaurant to do?
 
 Hospitals do not publicly advertise costs. But on top of that, each insurance provider has a *negotiated rate* for each service the hospital provides. So I might receive a bill of \\$1,000 for a doctor's visit, where the other guy in the waiting room only sees \\$500. It can also vary from hospital to hospital.
+
+## Proposal
+
+What I'm trying to say here, is as a society we've let ourselves slowly accept this terrible, degrading system which is supposed to treat our most important asset, our health. (I know, that was a bit cheesy.)
+
+Though I would love to see some radical changes to make our healthcare system more "European-ized", (and simply do away with health insurance) I know most people would call me a crazy socialist for that. Let me propose two small changes that would massively benefit the American health.
+
+### Transparent Pricing
+
+The way that hospitals charge people is very complicated and unfair. Insurance companies should be made responsible for this, because that is literally their job. It should be easier to go to your insurance provider online or by phone, and search through different medical codings and find the exact *negotiated rate* for each item. If that line item on your bill doesn't match the negotiated rate shown by your insurance provider, then you know there has been a mistake or deliberate deceit.
+
+Hospitals should also publish rates for each medical coding for people *without* insurance. This can also help aid with transparency and could even help push costs down for patients because of pricing competitions. (Think of why gas stations always come in pairs and show off their prices.)
+
+### Health Incentives
+
+Another way to limit medical spending is to simply be healthier, and needing less visits to a medical office. One way to achieve this is with "health-focused" design. My town is very pedestrian friendly, but I've been in places where the pedestrian infrastructure is awful. Have you ever noticed how those places tend to be the most obese? Pedestrian infrastructure is a good start, but we also need more outdoor "third" spaces for people to excersise, hike, and recreate.
+
+Lastly, as a society we *absolutely need* to stop rejecting science and scientific research. During the COVID-19 pandemic, wearing a mask stopped being a health-responsible decision and started becoming a political statement. Get over yourself; listen to science, wear the mask, and get the shot. It really doesn't hurt that bad.
