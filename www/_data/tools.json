@@ -46,5 +46,10 @@
     "name": "Pokemon Go Catch Rate",
     "url": "https://app.nicfv.com/pokemon-go/",
     "about": "A catch rate calculator for the mobile game, Pokemon Go."
+  },
+  {
+    "name": "Sudoku Builder",
+    "url": "https://app.nicfv.com/sudoku/",
+    "about": "Generate Sudoku boards with code."
   }
 ]
