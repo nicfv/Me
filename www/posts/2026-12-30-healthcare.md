@@ -27,7 +27,7 @@ I don't have the "best" insurance. I picked the high-deductible health plan so I
 
 But if you don't have insurance at all? What are you supposed to do?
 
-One problem in the American health care system is that insurance is tied to your job. So, no job = no insurance. You can pay market rates for insurance (several times higher than paying through your employer), or if you work at least 80 hours per month and you have an extremely low *income*, you may also qualify for Medicaid but will need to reapply every 6 months.
+One problem in the American health care system is that insurance is tied to your job. So, no job = no insurance. You can pay market rates for insurance (several times higher than paying through your employer), or if you work at least 80 hours per month and you have an extremely low income, you may also qualify for Medicaid but will need to reapply every 6 months.
 
 The fact that hospitals can legally charge tens of thousands of dollars for a few hours in the ER without surgery is ludicrous. Well, let me rephrase that.
 
